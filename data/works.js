@@ -379,8 +379,8 @@ const SITE_DATA = {
           "zh": "书桌 · 2024 · 纸本炭笔 · 39.3 × 51.2 in"
         },
         "images/works/drawing-portrait-20260910.webp": {
-          "en": "Seated Girl · 2026 · Charcoal on paper",
-          "zh": "坐着的女孩 · 2026 · 纸本炭笔"
+          "en": "Self-Portrait · 2026 · Charcoal on paper",
+          "zh": "自画像 · 2026 · 纸本炭笔"
         }
       }
     },
