@@ -800,3 +800,7 @@ footer { padding-inline: var(--page-gutter); gap: 16px; flex-wrap: wrap; }
   .wd-close-quarters .wd-statement,
   .wd-close-quarters .wd-gallery { grid-column: 1 / -1; }
 }
+
+.wd-observational .wd-fig { flex-direction: column; aspect-ratio: auto; }
+.wd-observational .wd-fig img { height: auto; }
+.wd-caption { align-self: stretch; margin-top: 14px; font-size: 12px; line-height: 1.7; color: var(--muted); }

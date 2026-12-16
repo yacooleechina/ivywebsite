@@ -26,6 +26,7 @@
     return `<div class="wd-gallery">${imgs.map((img, i) =>
       `<figure class="wd-fig">
         <img src="${displayImageSrc(img)}" alt="${work.title} — ${i + 1}" loading="lazy" decoding="async">
+        ${work.imageCaptions?.[img] ? `<figcaption class="wd-caption"><span class="en">${work.imageCaptions[img].en}</span><span class="zh">${work.imageCaptions[img].zh}</span></figcaption>` : ''}
       </figure>`
     ).join('')}</div>`;
   }
