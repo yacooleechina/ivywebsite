@@ -345,7 +345,7 @@ const SITE_DATA = {
       "id": "observational-drawing",
       "title": "Observational Drawing",
       "titleZh": "观察绘画",
-      "year": 2024,
+      "year": "2024–2026",
       "category": "Drawing  Series",
       "categoryZh": "绘画系列",
       "series": "SFK",
@@ -355,7 +355,8 @@ const SITE_DATA = {
       "images": [
         "images/works/observation-final-20261216-3.webp",
         "images/works/observation-final-20261216-2.webp",
-        "images/works/observation-final-20261216-4.webp"
+        "images/works/observation-final-20261216-4.webp",
+        "images/works/drawing-portrait-20260910.webp"
       ],
       "statement": "Observational drawing is where I learn to slow down. I follow the links of a bracelet, study the weight of a metal valve, and trace the light across a familiar room. In the painting of a hand touching a cat, I look at how the textures of skin and fur meet.",
       "statementZh": "观察绘画让我学会慢下来。我沿着手链的链环一点点看过去，琢磨怎样画出金属阀门的分量，也追着光线看它如何穿过熟悉的房间。画手抚摸猫的瞬间，我关注的是皮肤和毛发相接处不同的质感。",
@@ -376,6 +377,10 @@ const SITE_DATA = {
         "images/works/observation-final-20261216-4.webp": {
           "en": "Desk · 2024 · Charcoal on paper · 39.3 × 51.2 in",
           "zh": "书桌 · 2024 · 纸本炭笔 · 39.3 × 51.2 in"
+        },
+        "images/works/drawing-portrait-20260910.webp": {
+          "en": "Seated Girl · 2026 · Charcoal on paper",
+          "zh": "坐着的女孩 · 2026 · 纸本炭笔"
         }
       }
     },

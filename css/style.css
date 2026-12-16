@@ -810,7 +810,7 @@ footer { padding-inline: var(--page-gutter); gap: 16px; flex-wrap: wrap; }
 .wd-reading h1 { font: 400 32px/1.2 Georgia,serif; }
 .wd-reading p { max-width: 68ch; margin: 1em 0; font-size: 17px; line-height: 1.7; }
 @media (min-width: 761px) {
-  .wd-observational .wd-gallery { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .wd-observational .wd-gallery { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
 @media (max-width: 760px) {
   .wd-observational .wd-gallery { grid-template-columns: 1fr; gap: 28px; }
