@@ -17,7 +17,7 @@
       `<span class="en">${d.artist.tagline}</span>` +
       `<span class="zh">${d.artist.taglineZh}</span>`;
     document.querySelector('.hero-eyebrow').innerHTML =
-      `<span class="en">The Shaped Self: Gaze, Space, and Collective Behaviour</span>` +
+      `<span class="en">The Shaped Self: Gaze, Space, and Collective Behavior</span>` +
       `<span class="zh">被塑造的自我：注视、空间与集体行为</span>`;
 
     // Hero photo
@@ -43,7 +43,7 @@
 
       const stmtHtml = work.statement ? `
           <p class="work-stmt">
-            <span class="en">${work.statement}</span>
+            <span class="en">${work.statement.replace(/\n\n/g, '<br><br>')}</span>
             <span class="zh">${work.statementZh || ''}</span>
           </p>` : '';
 

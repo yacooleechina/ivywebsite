@@ -7,10 +7,10 @@ const SITE_DATA = {
     "location": "Beijing",
     "locationZh": "北京",
     "artistPhoto": "images/artist.jpg",
-    "tagline": "My work begins with experiences of being watched, judged, and pressured, and explores how bodies and identities are shaped by the spaces and collective behaviours around them.",
-    "taglineZh": "我的创作从成长中被注视、被评价和承受压力的经历出发，关注周围的环境、他人的目光，以及人们跟随群体的行为，如何影响我们看待自己、感受身体和做出选择。",
-    "bio": "Li Weiyi is a young artist based in Beijing, working across painting, digital painting, sculpture, and installation. Her work grows from personal memory and everyday observation, connecting the emotional pressures of growing up with the spaces and social patterns that shape individual experience.\n\nThrough bodies, domestic spaces, urban structures, and repeated forms, she explores how being watched, judged, and pressured can reshape a person’s sense of self, and how individuals are shaped by spaces, systems, and collective behaviour. Moving between two-dimensional and three-dimensional forms, her practice connects intimate experiences with observations of urban restoration and shared routes through the city, examining how belonging, conformity, and change affect the way people inhabit their surroundings.",
-    "bioZh": "李惟祎是一位生活并学习于北京的年轻艺术创作者，以绘画、板绘、雕塑和装置进行创作。她的作品源于个人记忆与日常观察，将成长中的情绪压力与塑造个体经验的空间和社会行为模式联系起来。\n\n通过身体、居住空间、城市结构与重复的形态，她探索被注视、被评判和被施压的经验如何改变自我感知，以及空间、系统与集体行为如何塑造个体。她的创作在二维与三维之间展开，将私密的个人经验与对城市修复、共同游览路线的观察相联系，思考归属、趋同与变化如何影响人们感知和置身于周围环境的方式。",
+    "tagline": "My work begins with the experience of being watched, judged, and pressured. Through painting, sculpture, and installation, I explore how the spaces we inhabit and the behaviors we share shape the way we see ourselves and relate to others.",
+    "taglineZh": "我的创作始于成长中被注视、被评价和承受压力的经历。通过绘画、雕塑和装置，我关注我们身处的环境和共同的行为习惯如何影响我们看待自己、与他人相处的方式。",
+    "bio": "Weiyi Li is a Beijing-based artist working across painting, digital painting, sculpture, and installation. Her practice begins with personal memories and close observations of everyday life, from the feeling of being watched in a classroom to the quiet distance between strangers in a crowded subway.\n\nShe is drawn to contradictions in familiar situations, such as a smile that conceals discomfort or a renovated neighborhood that loses traces of everyday life. Through distorted figures, repeated forms, and experiments with materials such as sugar, clay, and reflective surfaces, she gives physical form to these experiences.\n\nHer work moves between personal vulnerability and the wider social environments that shape how people see themselves and one another.",
+    "bioZh": "李惟祎生活并学习于北京，主要通过绘画、板绘、雕塑和装置进行创作。她的灵感来自个人记忆和对日常生活的观察，从教室里被人注视的不自在，到拥挤地铁中陌生人之间的疏离感。\n\n她常常被日常生活中的矛盾所吸引。微笑背后可能隐藏着不安，翻新后的街区渐渐失去原有的生活痕迹。她通过扭曲的人物形态、重复的结构，以及对糖、黏土和镜面等材料的尝试，将这些感受转化为可以被看见的作品。\n\n她的创作从个人的敏感与不安出发，逐渐延伸到对周围环境的观察，思考这些环境如何影响我们认识自己和理解他人。",
     "education": [
       {
         "year": "2024-2027",
@@ -36,8 +36,8 @@ const SITE_DATA = {
         "images/works/watching-01.jpg",
         "images/works/watching-02.jpg"
       ],
-      "statement": "Based on a real classroom scene, this drawing transforms an ordinary learning space into a psychological space of observation and pressure. The oversized figure and reflected self create a quiet tension, suggesting how being watched can change the way a person sees and inhabits their own body.",
-      "statementZh": "这件作品源于一个真实的教室场景。我将普通的学习空间转化为一个充满注视与压力的心理空间。画面中被放大的站立人物与镜中的自我形成紧张关系，暗示被观看的经验如何改变我对身体和自我的感知。",
+      "statement": "I drew a familiar classroom as it feels when I sense someone watching me. In the mirror, I see myself from a distance. The difference in scale between the standing figure and the reflection captures how suddenly I can become aware of my own body.",
+      "statementZh": "我画的是一间熟悉的教室，也是我察觉有人看着我时的感受。透过镜子，我仿佛站在远处看自己。站立的人物与镜中倒影之间的大小反差，表现了那一刻我突然开始在意自己身体的感觉。",
       "size": "1.5m * 2m",
       "sizeZh": "1.5米 * 2米",
       "featured": true
@@ -50,18 +50,18 @@ const SITE_DATA = {
       "category": "MIXED MEDIA DRAWING",
       "categoryZh": "综合材料绘画",
       "series": "Who Is Watching Me?",
-      "medium": "Charcoal and gesso on paper",
-      "mediumZh": "纸本炭笔、石膏底料",
-      "size": "2.5m * 3m",
-      "sizeZh": "2.5米 * 3米",
-      "heroImage": "images/works/who-is-watching-me-reconstructed-final-20261216.webp",
+      "medium": "Charcoal and acrylic on paper",
+      "mediumZh": "纸本炭笔、丙烯",
+      "size": "Left 98 × 118 in · Right 59 × 78 in",
+      "sizeZh": "左 98 × 118 英寸 · 右 59 × 78 英寸",
+      "heroImage": "images/works/reconstructed-cover.webp",
       "images": [
         "images/works/watching-r-03.jpg",
         "images/works/watching-r-04.jpg",
         "images/works/watching-r-01.jpg"
       ],
-      "statement": "Reworking the original classroom scene, this piece turns the space into a more fragmented and unstable psychological environment. The figures, reflections, and darkened surfaces suggest how external attention can gradually become internal pressure.",
-      "statementZh": "在重新处理原本的课堂场景时，我将空间转化为一个更加破碎和不稳定的心理环境。画面中的人物、倒影与加深的表面暗示外部的注视如何逐渐变成内在压力。",
+      "statement": "I returned to the classroom drawing to explore what happens when the feeling of being watched lingers. I broke up the space, darkened the surfaces, and let figures merge with their reflections. It becomes harder to tell where someone else’s gaze ends and my own scrutiny begins.",
+      "statementZh": "我重新画了那间教室，想知道被注视的感觉为什么会一直留下来。我打碎原有的空间，加深画面的暗部，让人物和倒影交叠在一起。渐渐地，我分不清究竟是别人在看我，还是我在审视自己。",
       "featured": true,
       "layoutPages": [
         {
@@ -107,6 +107,12 @@ const SITE_DATA = {
           "width": 2400,
           "height": 1239,
           "alt": "The City’s Dental Ailment,2026\n11.8 × 15.7in(each)\nSilkscreen on paper\nI also use silkscreen prints within this body of work. The buildup of screen‑printed layers resembles successive outer skins draped over the city, visualizing the overlay of urban renewal."
+        },
+        {
+          "src": "images/project-pages/dental-revised-20261019-2.webp",
+          "width": 2400,
+          "height": 1134,
+          "alt": "Hutong observations, sketches and material experiments"
         }
       ],
       "images": [
@@ -129,8 +135,8 @@ const SITE_DATA = {
         "images/works/city-2-5-20261019.webp",
         "images/works/city-2-2-20261019.webp"
       ],
-      "statementZh": "这件作品来自我对北京胡同的观察。翻新后的院落与灰瓦屋顶变得更加整齐、光鲜，原本的生活痕迹却可能逐渐淡去。我用牙齿修饰作比喻：表面焕然一新，并不意味着下面的问题已经解决。\n\n通过丝网版画、绘画和装置，我关注城市呈现出的样子与其中承载的生活之间的距离。糖为模型城市覆上一层明亮、半透明的外壳，却也脆弱、容易融化。这层不稳定的表面，让看似完美、持久的城市形象变得易碎，也促使我追问：修复保留了什么，又遮住了什么？",
-      "statement": "This project began with my observations of Beijing hutongs, where renovated courtyards and grey tiled roofs can appear increasingly polished while traces of everyday life become less visible. I imagine this transformation through a dental metaphor: a smooth new surface does not necessarily resolve what lies beneath.\n\nThrough silkscreen prints, paintings, and an installation, I explore the gap between a city's appearance and the lives it holds. Sugar gives the model city a bright, translucent coating, but it is also fragile and prone to melting. Its unstable surface turns the promise of a lasting, perfected city into something vulnerable, inviting a closer look at what renovation preserves and what it covers over.",
+      "statementZh": "走在北京的胡同里，我注意到翻修后的建筑越来越光鲜，日常生活的痕迹却渐渐淡去。这让我想到给牙齿做贴面，表面变得漂亮了，底下的问题却未必得到解决。\n\n受胡同里传统糖画的启发，我给城市模型浇上了一层糖。它透亮又脆弱，让我想到城市更新带来的种种承诺。一座城市翻新时，什么被保留下来，又有什么消失在崭新的表面之下？",
+      "statement": "Walking through Beijing’s hutongs, I noticed how newly renovated buildings could look increasingly polished while traces of everyday life gradually disappeared. This reminded me of a dental treatment that improves the surface without necessarily addressing what lies beneath.\n\nInspired by the traditional sugar paintings of Beijing’s hutongs, I coated a model city in sugar. Its translucent, fragile surface became a metaphor for the promises of urban renewal. What is preserved when a city is restored, and what disappears beneath its new surface?",
       "featured": true,
       "size": "31.50 × 61.02 × 25.59 in",
       "sizeZh": "31.50 × 61.02 × 25.59 英寸"
@@ -144,17 +150,17 @@ const SITE_DATA = {
       "year": 2026,
       "category": "Mixed Media Installation",
       "categoryZh": "综合材料装置",
-      "medium": "Acrylic, acrylic boxes, printed figures",
-      "mediumZh": "丙烯、亚克力盒、印刷人物图像",
-      "size": "78 × 59 × 19 in",
-      "sizeZh": "78 × 59 × 19 英寸",
-      "heroImage": "images/works/close-quarters-final-20261216.webp",
+      "medium": "Acrylic, printed fabric figurines, mirror sheet, acrylic on canvas",
+      "mediumZh": "亚克力、印花布偶、镜面板、布面丙烯",
+      "size": "39.4 × 13.8 × 13.8 in · 9.8 × 9.8 × 9.8 in · 39.5 × 59.1 in",
+      "sizeZh": "39.4 × 13.8 × 13.8 英寸 · 9.8 × 9.8 × 9.8 英寸 · 39.5 × 59.1 英寸",
+      "heroImage": "images/works/close-quarters-cover-20261116.webp",
       "images": [
         "images/works/close-quarters-overview-20261115.webp",
         "images/works/close-quarters-details-20261115.webp"
       ],
-      "statement": "This project draws inspiration from my observations inside subway spaces. I seek to examine the distortions shaped by physical space, physical closeness, and emotional distance between people amid urban development.",
-      "statementZh": "这件作品的灵感来自我对地铁空间的观察。我希望探索在城市发展过程中，空间的限制、身体之间的贴近与人与人之间的情感距离如何共同造成扭曲。",
+      "statement": "On a crowded subway, strangers can stand shoulder to shoulder without acknowledging one another. I became interested in this contradiction between physical closeness and emotional distance.\n\nThrough painting, compressed fabric figures, and distorted reflections, I explore how confined spaces affect our bodies and our relationships with others.",
+      "statementZh": "在拥挤的地铁里，陌生人可以肩并肩地站着，却彼此没有交流。我开始关注这种身体上的接近与情感上的疏离之间的矛盾。\n\n通过绘画、被挤压的布制人物和扭曲的镜面影像，我探索狭小的空间如何影响我们的身体，以及人与人之间的关系。",
       "featured": true,
       "layoutPages": [
         {
@@ -185,8 +191,8 @@ const SITE_DATA = {
       "category": "Sculpture Installation",
       "categoryZh": "雕塑装置",
       "series": "SFK",
-      "medium": "Wood, metal wire, expanding foam, clay, plaster bandages, spray paint and acrylic",
-      "mediumZh": "木板、金属丝、发泡胶、黏土、石膏绷带、喷漆、丙烯",
+      "medium": "Wire, foam rubber, foam clay, board, acrylic",
+      "mediumZh": "金属丝、泡沫橡胶、泡沫黏土、板材、丙烯",
       "heroImage": "images/works/city-walk-final-20261216.webp",
       "layoutPages": [
         {
@@ -228,11 +234,11 @@ const SITE_DATA = {
         "images/works/march-6-3-20261019.webp",
         "images/works/march-6-4-20261019.webp"
       ],
-      "statementZh": "这件作品来自我对社交媒体打卡的观察：人们跟着推荐去相同的地点、走相似的路线、拍相似的照片。我将这些重复的行动转化为五组腿部雕塑，把注意力从每个人的面孔转向人们共有的动作。\n\n被拉长、扭曲的腿看似正在向前迈步，却始终停在原地。重复的形态既表现与他人同行的吸引力，也暗示选择不同方向时的困难。雕塑被放进公共空间，与真实的行人相遇。我不想简单地把共同的行为等同于失去自我，而是想问：我们穿行城市的路线，有多少是自己选择的？",
-      "statement": "Marching in Place grew from my observations of people following social-media recommendations to visit the same places, walk similar routes, and take similar photographs. I translated these repeated actions into five groups of leg sculptures, shifting attention from individual faces to the movements people share.\n\nThe elongated and twisted legs appear to stride forward, yet remain fixed in place. Their repeated forms suggest both the attraction of moving with others and the difficulty of choosing a different direction. Placed in public space, the sculptures bring this tension into contact with everyday pedestrians. Rather than treating shared behaviour as simply a loss of individuality, I ask: how much of our route through the city do we choose for ourselves?",
+      "statementZh": "跟着社交媒体上的推荐，人们常常去相同的地点，走相同的路线，拍相似的照片。我把这些重复的行为转化为五组拉长、扭曲的腿部雕塑。\n\n这些腿看似大步向前，却始终停在原地。看着行人从它们身边走过，我想问，我们在城市里走的路，有多少是自己选的？",
+      "statement": "Following social media recommendations, people often visit the same places, walk the same routes, and take similar photographs. I translated these repeated behaviors into five groups of elongated and twisted leg sculptures.\n\nAlthough the legs appear to stride forward, they remain fixed in place. As pedestrians move around them, I wonder how much of our route through the city we choose for ourselves.",
       "featured": true,
-      "size": "Dimensions variable",
-      "sizeZh": "尺寸可变"
+      "size": "31 × 19 × 8 in (each)",
+      "sizeZh": "31 × 19 × 8 英寸 （每件）"
     },
     {
       "id": "trapped-in-the-smile",
@@ -242,14 +248,14 @@ const SITE_DATA = {
       "category": "Sculpture Installation",
       "categoryZh": "雕塑装置",
       "series": "AW2",
-      "medium": "Clay, mixed media, red velvet",
-      "mediumZh": "粘土，混合媒介，红色天鹅绒",
+      "medium": "Clay, mixed media",
+      "mediumZh": "黏土、综合材料",
       "heroImage": "images/works/trapped-in-the-smile-final-20261216.webp",
       "images": [
         "images/works/trapped-02.jpg",
         "images/works/trapped-03.jpg"
       ],
-      "statement": "This sculpture explores the appearance anxiety I experienced because of my teeth. The enlarged mouth becomes a space where discomfort, protection, and self-recognition coexist. The small faces inside suggest the different versions of myself shaped by shame, avoidance, and the desire to accept my own image.",
+      "statement": "I used to feel self-conscious about my teeth whenever I smiled. The enlarged mouth becomes a space where discomfort, protection, and self-recognition coexist. The small faces inside suggest the different versions of myself shaped by shame, avoidance, and the desire to accept my own image.",
       "statementZh": "这件雕塑源于我因牙齿畸形而产生的容貌焦虑。被放大的嘴既是一个令人不安的部位，也是一个保护性的空间，包裹着其中的小面孔。通过将笑容转化为具体的结构，作品呈现了我面对不安全感，并逐渐与自己的牙齿和外貌和解的过程。",
       "featured": true,
       "layoutPages": [
@@ -265,7 +271,9 @@ const SITE_DATA = {
           "height": 1239,
           "alt": "2025，Clay, mixed media，31.5× 19.7× 19.7in"
         }
-      ]
+      ],
+      "size": "31.5 × 19.7 × 19.7 in",
+      "sizeZh": "31.5 × 19.7 × 19.7 英寸"
     },
     {
       "id": "one-girl-one-dog-one-home",
@@ -299,7 +307,9 @@ const SITE_DATA = {
           "height": 1239,
           "alt": "Acrylic on canvas, multiple panels,62× 118 in\n"
         }
-      ]
+      ],
+      "size": "62 × 118 in",
+      "sizeZh": "62 × 118 英寸"
     },
     {
       "id": "memory",
@@ -309,16 +319,16 @@ const SITE_DATA = {
       "category": "Relief Sculpture",
       "categoryZh": "浮雕",
       "series": "RISD Pre-College",
-      "medium": "Superlight clay, aluminum foil, white latex, acrylic and gesso on canvas",
-      "mediumZh": "超轻黏土、铝箔、白乳胶、丙烯、石膏底料、画布",
+      "medium": "Clay, aluminum foil, acrylic and gesso on canvas",
+      "mediumZh": "布面黏土、铝箔、丙烯、底料",
       "heroImage": "images/works/memory-final-20261216.webp",
       "images": [
         "images/works/relief-02.jpg",
         "images/works/relief-03.jpg",
         "images/works/relief-04.jpg"
       ],
-      "statementZh": "这件浮雕由重复的眼睛、扭曲的面孔和不平整的表面构成，将记忆转化为一种具体而不安的形态。作品暗示被注视和被评判的经验如何留存在身体中，并在时间中以碎片化的图像重新浮现。",
-      "statement": "Built from repeated eyes, distorted faces, and uneven surfaces, this relief sculpture turns memory into something physical and unsettling. The work suggests how being seen and judged can remain in the body, resurfacing as fragmented images over time.",
+      "statementZh": "我在两块画布上做出起伏的浮雕，让眼睛和零碎的面孔从表面浮现。有些眼睛直视观众，有些几乎隐没其中。我想表现的是，即使事情早已过去，被评判的感觉仍会以零散的片段重新浮现。",
+      "statement": "I built two reliefs on canvas, pressing eyes and fragments of faces into uneven surfaces. Some eyes meet the viewer’s gaze while others almost disappear. I wanted to give shape to the way a memory of being judged can return in fragments, long after the moment has passed.",
       "featured": true,
       "layoutPages": [
         {
@@ -327,7 +337,9 @@ const SITE_DATA = {
           "height": 1239,
           "alt": "Memory\n2025\n47.24×  19.69 in(each)\nClay, aluminum foil, acrylic and gesso on canvas\nBuilt from repeated eyes, distorted faces, and uneven \nsurfaces, this relief sculpture turns memory into something \nphysical and unsettling. The work suggests how being seen \nand judged can remain in the body, resurfacing as \nfragmented images over time."
         }
-      ]
+      ],
+      "size": "47.24 × 19.69 in (each)",
+      "sizeZh": "47.24 × 19.69 英寸 （每件）"
     },
     {
       "id": "observational-drawing",
@@ -341,12 +353,12 @@ const SITE_DATA = {
       "mediumZh": "纸本炭笔；布面丙烯",
       "heroImage": "images/works/observation-final-20261216-1.webp",
       "images": [
-        "images/works/observation-final-20261216-2.webp",
         "images/works/observation-final-20261216-3.webp",
+        "images/works/observation-final-20261216-2.webp",
         "images/works/observation-final-20261216-4.webp"
       ],
-      "statement": "This series comes from sustained observation of everyday objects. By studying their structure, light, texture, and details, I trained myself to look more slowly and understand the relationships between forms. These drawings became an important foundation for how I later approached space, the body, and material in my work.",
-      "statementZh": "这组观察绘画来自我对日常物件的持续观察。通过描绘它们的结构、光线、质感和细节，我训练自己更慢地观看，并理解物体之间的关系。这组作品也成为我之后处理空间、身体和材料时的重要基础。",
+      "statement": "Observational drawing is where I learn to slow down. I follow the links of a bracelet, study the weight of a metal valve, and trace the light across a familiar room. In the painting of a hand touching a cat, I look at how the textures of skin and fur meet.",
+      "statementZh": "观察绘画让我学会慢下来。我沿着手链的链环一点点看过去，琢磨怎样画出金属阀门的分量，也追着光线看它如何穿过熟悉的房间。画手抚摸猫的瞬间，我关注的是皮肤和毛发相接处不同的质感。",
       "featured": true,
       "imageCaptions": {
         "images/works/observation-final-20261216-1.webp": {
@@ -354,8 +366,8 @@ const SITE_DATA = {
           "zh": "手链 · 2024 · 纸本炭笔 · 39.3 × 78.5 in"
         },
         "images/works/observation-final-20261216-2.webp": {
-          "en": "Headphones · 2024 · Charcoal on paper · 39.3 × 51.2 in",
-          "zh": "耳机 · 2024 · 纸本炭笔 · 39.3 × 51.2 in"
+          "en": "Metal Valve · 2024 · Charcoal on paper · 39.3 × 51.2 in",
+          "zh": "金属阀门 · 2024 · 纸本炭笔 · 39.3 × 51.2 in"
         },
         "images/works/observation-final-20261216-3.webp": {
           "en": "Cat · 2024 · Acrylic on canvas · 11.8 × 15.7 in",

@@ -52,6 +52,15 @@
     if (work.layoutPages?.length) {
       const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
       detail.innerHTML = `<article class="wd-portfolio" aria-label="${escape(work.title)}">
+        <details class="wd-reading">
+          <summary><span class="en">Read about the work</span><span class="zh">阅读作品介绍</span></summary>
+          ${['en','zh'].map(lang => {
+            const zh = lang === 'zh';
+            const statement = zh ? work.detailStatementZh || work.statementZh : work.detailStatement || work.statement;
+            const meta = [work.year, zh ? work.mediumZh : work.medium, zh ? work.sizeZh || work.size : work.size].filter(Boolean);
+            return '<div class="'+lang+'"><h1>'+escape(zh ? work.titleZh : work.title)+'</h1><p>'+escape(meta.join(' · '))+'</p>'+statement.split('\n\n').map(t => '<p>'+escape(t)+'</p>').join('')+'</div>';
+          }).join('')}
+        </details>
         ${work.layoutPages.map((page, i) => `<figure class="wd-portfolio-page">
           <a href="${page.src}" target="_blank" rel="noopener" aria-label="${escape(work.title)} — ${i + 1}">
             <img src="${page.src}" width="${page.width}" height="${page.height}" alt="${escape(page.alt || work.title)}" loading="${i === 0 ? 'eager' : 'lazy'}" decoding="async">
